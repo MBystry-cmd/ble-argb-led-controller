@@ -133,15 +133,19 @@ Dostępne są trzy tryby animacji:
 
 ### Zrzuty ekranu
 
-
+*Ekran Startowy*
 ![Ekran Startowy](assets/screen1.jpg)
 
+*Wyszukane urządzenia*
 ![Wyszukane urządzenia](assets/screen2.jpg)
 
+*Ekran łączenia z urządzeniem*
 ![Ekran łączenia z urządzeniem](assets/screen3.jpg)
 
+*Opcje do sterowania*
 ![Opcje do sterowania](assets/screen4.jpg)
 
+*Ustawienia*
 ![Ustawienia](assets/screen5.jpg)
 
 ---
@@ -151,4 +155,4 @@ Dostępne są trzy tryby animacji:
 Nagranie przedstawia działanie aplikacji oraz efekt na pasku LED. 
 W trakcie demo następuje przełączenie z aplikacji na kamerę w celu pokazania fizycznego efektu działania.
 
-[![Demo](assets/screen4.jpg)](https://drive.google.com/file/d/1Ch_nuIEWJK7k59i3IusVSy1T4aGLjM7-/view?usp=drive_link)
+[[Link do Demo]](https://drive.google.com/file/d/1Ch_nuIEWJK7k59i3IusVSy1T4aGLjM7-/view?usp=drive_link)
